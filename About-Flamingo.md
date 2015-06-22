@@ -12,11 +12,11 @@ easily extract “information” from raw NetFlow data.
 A Flamingo system could be set up like this:
 ![System Overview](http://www.mdren.net/flamingo/FlamingoOverview.bmp)
 
-Often a network engineer finds a network traffic anomaly like the traffic spike below, and wants to investigate what is inside of that traffic spike.
+Often, a network engineer finds a network traffic anomaly like the traffic spike below, and wants to investigate what is inside of that traffic spike.
 
 ![Traffic Spike](http://www.mdren.net/flamingo/May30andMay18.png)
 
- With Flamingo the NetFlow or SFlow data can be displayed visually like this:
+ With Flamingo the NetFlow or sFlow data can be displayed visually like this:
 
 ![DDoS Attack](http://www.mdren.net/flamingo/05.28.15FirstFlamingo.bmp)
 
