@@ -20,3 +20,6 @@ Often a network engineer finds a network traffic anomaly like the traffic spike 
 
 ![DDoS Attack](http://www.mdren.net/flamingo/05.28.15FirstFlamingo.bmp)
 
+In the image below we show a second wave of the DDoS attack with a different attack method and with labels turned on (although the target address of the attack has been obscured).
+
+![Second Wave](http://www.mdren.net/flamingo/05.28Redacted.bmp)
