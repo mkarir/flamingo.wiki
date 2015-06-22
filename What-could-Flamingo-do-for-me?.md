@@ -8,3 +8,4 @@ methods to illustrate different aspects of the data
 
 Flamingo includes additional tools/filters to allow people to
 easily extract “information” from raw NetFlow data
+![System Overview](http://www.mdren.net/flamingo/FlamingoOverview.bmp)
