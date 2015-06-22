@@ -5,7 +5,9 @@ Flamingo was developed under Unix. It may be possible to compile this code under
  Sections to come
 
 Compiling Flamingo
+
 Setting up system
+
 Using Flamingo
 
 
