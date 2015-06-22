@@ -4,10 +4,17 @@ It was originally developed to accept Cisco NetFlow data streams from routers, b
 
 Flamingo was developed under Unix. It may be possible to compile this code under Windows but as yet a Windows version is awaiting a volunteer to “Show us how it’s done”.
 
+Index
+
+  * [About Flamingo](About Flamingo)
+
  Sections to come;
 
   * [Gallery](Gallery)
-Gallery
+  * [Compiling Flamingo](Compiling Flamingo)
+  * [Setting Up a System](Setting Up a System)
+  * [Using Flamingo](Using Flamingo)
+  * [About the Code](About the Code)
 
 Compiling Flamingo
 
