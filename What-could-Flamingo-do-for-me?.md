@@ -8,7 +8,15 @@ methods to illustrate different aspects of the data
 
 Flamingo includes additional tools/filters to allow people to
 easily extract “information” from raw NetFlow data
+
+A Flamingo system would be set up like the image below
 ![System Overview](http://www.mdren.net/flamingo/FlamingoOverview.bmp)
 
 Often a network engineer finds a network traffic anomaly like the traffic spike below, and wants to investigate what is inside of that traffic spike.
+
+![Traffic Spike](http://www.mdren.net/flamingo/May30andMay18.png)
+
+ With Flamingo the NetFlow or SFlow data can be displayed visually like the image below.
+
+![DDoS Attack](http://www.mdren.net/flamingo/05.28.15FirstFlamingo.bmp)
 
