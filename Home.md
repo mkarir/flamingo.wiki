@@ -6,6 +6,7 @@ Flamingo was developed under Unix. It may be possible to compile this code under
 
  Sections to come;
 
+  * [Gallery](Gallery)
 Gallery
 
 Compiling Flamingo
