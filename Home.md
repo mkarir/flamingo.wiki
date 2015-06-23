@@ -10,10 +10,10 @@ Index
 
  Sections to come;
 
-  * [2.0 Gallery](Gallery)
-  * [Compiling Flamingo](Compiling Flamingo)
-  * [Setting Up a System](Setting Up a System)
-  * [Using Flamingo](Using Flamingo)
-  * [About the Code](About the Code)
+  * [Gallery](2.0 Gallery)
+  * [Compiling Flamingo](3.0 Compiling Flamingo)
+  * [Setting Up a System](4.0 Setting Up a System)
+  * [Using Flamingo](5.0 Using Flamingo)
+  * [About the Code](6.0 About the Code)
 
 
