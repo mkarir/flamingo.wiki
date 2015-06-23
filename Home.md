@@ -16,12 +16,4 @@ Index
   * [Using Flamingo](Using Flamingo)
   * [About the Code](About the Code)
 
-Compiling Flamingo
-
-Setting Up a System
-
-Using Flamingo
-
-About the Code
-
 
