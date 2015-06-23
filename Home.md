@@ -6,11 +6,11 @@ Flamingo was developed under Unix. It may be possible to compile this code under
 
 Index
 
-  * [About Flamingo](About Flamingo)
+  * [About Flamingo](1.0 About Flamingo)
 
  Sections to come;
 
-  * [Gallery](Gallery)
+  * [2.0 Gallery](Gallery)
   * [Compiling Flamingo](Compiling Flamingo)
   * [Setting Up a System](Setting Up a System)
   * [Using Flamingo](Using Flamingo)
