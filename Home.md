@@ -10,7 +10,7 @@ Index
 
  Sections to come;
 
-  * [Gallery](Gallery)
+  * [Gallery(Gallery)
   * [Compiling Flamingo](Compiling Flamingo)
   * [Setting Up a System](Setting Up a System)
   * [Using Flamingo](Using Flamingo)
