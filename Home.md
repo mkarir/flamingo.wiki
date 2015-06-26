@@ -7,9 +7,6 @@ Flamingo was developed under Unix. It may be possible to compile this code under
 Index
 
   * [About Flamingo](1.0 About Flamingo)
-
- Sections to come;
-
   * [Gallery](2.0 Gallery)
   * [Compiling Flamingo](3.0 Compiling Flamingo)
   * [Setting Up a System](4.0 Setting Up a System)
