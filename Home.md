@@ -12,5 +12,7 @@ Index
   * [Setting Up a System](4.0 Setting Up a System)
   * [Using Flamingo](5.0 Using Flamingo)
   * [About the Code](6.0 About the Code)
+  * [Frequently Asked Questions](6.0 Frequently Asked Questions)
+  * [The Path Forward](6.0 The Path Forward)
 
 
